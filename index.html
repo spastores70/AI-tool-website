@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover fast AI tools for writing, design, coding, research, and productivity." />
+    <title>AI Tools Directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero-shell">
+      <nav class="nav container">
+        <a class="brand" href="#">AI Tools Hub</a>
+        <a class="ghost-button" href="#directory">Browse tools</a>
+      </nav>
+
+      <section class="hero container">
+        <div>
+          <p class="eyebrow">Curated • Fast • Searchable</p>
+          <h1>Find the best AI tools in one calm, fast directory.</h1>
+          <p class="hero-copy">
+            Search by use case, filter by category, save favorites, and explore what’s trending this week.
+          </p>
+          <div class="hero-stats">
+            <article><strong>120+</strong><span>Tools</span></article>
+            <article><strong>12</strong><span>Categories</span></article>
+            <article><strong>24/7</strong><span>Fresh picks</span></article>
+          </div>
+        </div>
+
+        <aside class="spotlight-card" aria-label="Trending tool spotlight">
+          <p class="eyebrow">Trending now</p>
+          <h2>NovaWrite</h2>
+          <p>AI writing assistant for teams that want polished copy in seconds.</p>
+          <ul>
+            <li>+18% weekly growth</li>
+            <li>Used by 3.2k creators</li>
+            <li>Best for blogs, briefs, and email</li>
+          </ul>
+        </aside>
+      </section>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Directory</p>
+            <h2>Explore AI tools</h2>
+          </div>
+          <button id="clearFilters" class="ghost-button" type="button">Clear filters</button>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box" for="searchInput">
+            <span>🔎</span>
+            <input id="searchInput" type="search" placeholder="Search by name, category, or use case" />
+          </label>
+          <div id="categoryChips" class="chip-row" aria-label="Tool categories"></div>
+        </div>
+
+        <section class="content-grid">
+          <article class="card">
+            <div>
+              <p class="card-kicker">Favorites</p>
+              <h3>Your saved picks</h3>
+              <p id="favoritesSummary">No favorites saved yet. Tap the heart on any card to save it here.</p>
+            </div>
+            <ul id="favoritesList" class="mini-list"></ul>
+          </article>
+
+          <article class="card">
+            <div>
+              <p class="card-kicker">Trending</p>
+              <h3>Fast-rising tools</h3>
+            </div>
+            <ul id="trendingList" class="mini-list"></ul>
+          </article>
+        </section>
+      </section>
+
+      <section id="directory" class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Results</p>
+            <h2 id="resultsHeading">All tools</h2>
+          </div>
+          <p id="resultsMeta" class="muted">Showing all tools</p>
+        </div>
+        <div id="toolGrid" class="tool-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
